@@ -1,0 +1,79 @@
+# ==============================================================================
+# Secrets, Firebase & Signing (JANGAN di-commit ke Git)
+# ==============================================================================
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+android/key.properties
+**/*.jks
+**/*.keystore
+.env
+.env.*
+
+# ==============================================================================
+# Flutter / Dart / Pub
+# ==============================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.widget_preview/
+/build/
+/coverage/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# ==============================================================================
+# Android / Gradle
+# ==============================================================================
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+/android/app/debug
+/android/app/profile
+/android/app/release
+*.apk
+*.aab
+
+# ==============================================================================
+# iOS / macOS
+# ==============================================================================
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+.swiftpm/
+
+# ==============================================================================
+# IDE & Editors
+# ==============================================================================
+.idea/
+*.iml
+*.ipr
+*.iws
+.atom/
+.history
+*.swp
+# Uncomment baris di bawah jika tidak ingin commit konfigurasi VS Code:
+# .vscode/
+
+# ==============================================================================
+# OS & Miscellaneous
+# ==============================================================================
+.DS_Store
+Thumbs.db
+*.class
+*.log
+*.pyc
+.build/
+.buildlog/
+.svn/
+migrate_working_dir/
+
+# ==============================================================================
+# Local Archives & Design Reference
+# ==============================================================================
+OrdinaApp.zip
+design_reference/
+flutter_linux_*.tar.xz
